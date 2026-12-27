@@ -26,21 +26,21 @@
 
 /** Lots of different version numbers **/
 
-#define VERSIONSTR "5.0.4"
+#define VERSIONSTR "5.0.5"
 
 // The version as seen in the Windows resource
-#define RC_FILEVERSION 5,0,4,0
-#define RC_PRODUCTVERSION 5,0,4,0
+#define RC_FILEVERSION 5,0,5,0
+#define RC_PRODUCTVERSION 5,0,5,0
 #define RC_PRODUCTVERSION2 VERSIONSTR
 // These are for content versioning.
 #define VER_MAJOR 5
 #define VER_MINOR 0
-#define VER_REVISION 4
+#define VER_REVISION 5
 
 // This should always refer to the UZDoom version a derived port is based on and not reflect the derived port's version number!
 #define ENG_MAJOR 5
 #define ENG_MINOR 0
-#define ENG_REVISION 4
+#define ENG_REVISION 5
 
 // Version stored in the ini's [LastRun] section.
 // Bump it if you made some configuration change that you want to
@@ -51,11 +51,11 @@
 // Protocol version used in demos.
 // Bump it if you change existing DEM_ commands or add new ones.
 // Otherwise, it should be safe to leave it alone.
-#define DEMOGAMEVERSION 0x221
+#define DEMOGAMEVERSION 0x222
 
 // Minimum demo version we can play.
 // Bump it whenever you change or remove existing DEM_ commands.
-#define MINDEMOVERSION 0x221
+#define MINDEMOVERSION 0x222
 
 // SAVEVER is the version of the information stored in level snapshots.
 // Note that SAVEVER is not directly comparable to VERSION.
